@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#101113">
+  <meta name="description" content="TRABO, a two-player strategy game on one phone. One ball. No loyalty.">
+  <title>TRABO</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="TRABO">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <link rel="preload" href="fonts/federo.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/jost.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body class="opening">
+
+<!-- Emblems: one family, 48 × 48, thin line -->
+<svg class="defs" aria-hidden="true">
+  <symbol id="moon" viewBox="0 0 48 48">
+    <path d="M29 9a15.500 15.500 0 1 0 10 21.500A13 13 0 0 1 29 9z"/>
+    <path d="M19.500 16.500a11 11 0 0 0 5 17.500"/>
+  </symbol>
+  <symbol id="flame" viewBox="0 0 48 48">
+    <path d="M25 7c1 7 11 11.500 11 21.500A12 12 0 0 1 12 28.500c0-5 2.500-8 5-11 .5 3 1.500 4.500 3.500 5.500C20 17 21 11 25 7z"/>
+    <path d="M24.500 27c.5 3 4 4.500 4 8a4.500 4.500 0 0 1-9 0c0-3.500 3.500-5 5-8z"/>
+  </symbol>
+  <symbol id="wave" viewBox="0 0 48 48">
+    <path d="M7 31c7 0 7.500-17 19-17 7.500 0 12 5 12 10 0 4-3 6.500-6 6.500S27 28.500 27 26s1.800-4 4-4"/>
+    <path d="M9 37c4-3 7-3 10.500 0s7 3 10.500 0 6-3 9.500 0"/>
+    <path d="M14 30c5-1.500 5-9.500 11-11"/>
+  </symbol>
+  <symbol id="key" viewBox="0 0 48 48">
+    <circle cx="24" cy="15" r="7"/><circle cx="24" cy="15" r="3"/>
+    <path d="M24 22v18.500M21 25.500h6M24 40.500h6.500V37M24 34h5v3"/>
+  </symbol>
+  <symbol id="palm" viewBox="0 0 48 48">
+    <path d="M25 19c0 8-1.500 14-4.500 20.500M14 39.500h20"/>
+    <path d="M25 19c-3-6-10-7.500-14.500-3C16 14.800 21 16 25 19zM25 19c3-6 10-7.500 14.500-3C34 14.800 29 16 25 19zM25 19c-6 0-11 4-11.500 10C16 24 20 21 25 19zM25 19c6 0 11 4 11.500 10C34 24 30 21 25 19zM25 19c-2.500-4-2-8.500 1-11.500C28 11.500 27.500 15.500 25 19z"/>
+  </symbol>
+  <symbol id="star" viewBox="0 0 48 48">
+    <path d="M24.00 6.00L25.91 19.38L31.07 16.93L28.62 22.09L42.00 24.00L28.62 25.91L31.07 31.07L25.91 28.62L24.00 42.00L22.09 28.62L16.93 31.07L19.38 25.91L6.00 24.00L19.38 22.09L16.93 16.93L22.09 19.38z"/><path d="M24 24L24.00 6.00M24 24L31.07 16.93M24 24L42.00 24.00M24 24L31.07 31.07M24 24L24.00 42.00M24 24L16.93 31.07M24 24L6.00 24.00M24 24L16.93 16.93"/>
+  </symbol>
+  <symbol id="crown" viewBox="0 0 48 48">
+    <path d="M12.500 33L10 18l8 6.500L24 13l6 11.500L38 18l-2.500 15zM12.500 37h23"/>
+    <circle cx="10" cy="16" r="1.800"/><circle cx="24" cy="11" r="1.800"/><circle cx="38" cy="16" r="1.800"/>
+  </symbol>
+  <symbol id="eye" viewBox="0 0 48 48">
+    <path d="M7.500 25C12 18.500 17.500 15 24 15s12 3.500 16.500 10C36 31.500 30.500 35 24 35S12 31.500 7.500 25z"/>
+    <circle cx="24" cy="25" r="6.500"/><circle cx="24" cy="25" r="2.200"/>
+  </symbol>
+</svg>
+
+
+<main id="home" class="screen home">
+  <header>
+    <h1 class="wordmark">
+      <svg viewBox="0 0 346 80" role="img" aria-label="TRABO">
+        <g fill="none" stroke="#F2ECE0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M8 8h44M30 8v64"/>
+          <path d="M78 72V8h20a17 17 0 0 1 0 34H78M98 42l18 30"/>
+          <path d="M138 72l25-64l25 64"/>
+          <path d="M212 8h20a15.500 15.500 0 0 1 0 31h-20zM212 39h23a16.500 16.500 0 0 1 0 33h-23z"/>
+        </g>
+        <g class="dial-ring" fill="none" stroke="#C9B083" stroke-width="5" stroke-linecap="round">
+          <path pathLength="1" d="M312.11 8.59A32 32 0 0 1 333.71 24.00"/>
+          <path pathLength="1" d="M337.69 35.55A32 32 0 0 1 306.00 72.00"/>
+          <path pathLength="1" d="M294.01 69.67A32 32 0 0 1 299.89 8.59"/>
+        </g>
+        <circle class="dial-ball" cx="306" cy="40" r="12" fill="#F2ECE0"/>
+      </svg>
+    </h1>
+    <p class="tagline">One ball. No loyalty.</p>
+  </header>
+
+  <div class="players">
+    <button class="player" type="button"></button>
+    <div class="standing" hidden>
+      <p></p>
+      <button id="reset-score" type="button" aria-label="Reset match score">Reset</button>
+    </div>
+    <button class="player" type="button"></button>
+  </div>
+
+  <form class="options">
+    <fieldset>
+      <legend>Board</legend>
+      <label><input type="radio" name="size" value="quick"><span>Quick<small>9 × 7</small></span></label>
+      <label><input type="radio" name="size" value="master"><span>Master<small>11 × 9</small></span></label>
+    </fieldset>
+    <fieldset>
+      <legend>Time<small>min + sec</small></legend>
+      <label><input type="radio" name="time" value="3+2"><span>3 + 2</span></label>
+      <label><input type="radio" name="time" value="5+3"><span>5 + 3</span></label>
+      <label><input type="radio" name="time" value="10+0"><span>10 + 0</span></label>
+    </fieldset>
+  </form>
+
+  <button id="play" class="primary" type="button">Play</button>
+
+  <nav>
+    <button type="button" data-go="rules">Rules</button>
+    <button type="button" class="sound"></button>
+  </nav>
+
+  <footer>
+    Made by Abdelhakim Zetati
+    <svg class="infinity" viewBox="0 0 60 24" aria-hidden="true">
+      <path d="M30 12C24 4 18 2 13 2a10 10 0 0 0 0 20c5 0 11-2 17-10S42 2 47 2a10 10 0 0 1 0 20c-5 0-11-2-17-10z"/>
+      <path class="light" pathLength="100" d="M30 12C24 4 18 2 13 2a10 10 0 0 0 0 20c5 0 11-2 17-10S42 2 47 2a10 10 0 0 1 0 20c-5 0-11-2-17-10z"/>
+    </svg>
+  </footer>
+</main>
+
+<main id="setup" class="screen page" hidden>
+  <div class="preview"></div>
+  <input class="name-input" type="text" maxlength="12" autocomplete="off" autocapitalize="words" spellcheck="false" enterkeyhint="done" aria-label="Name">
+  <div class="emblems" role="group" aria-label="Emblem"></div>
+  <div class="colors" role="group" aria-label="Color"></div>
+  <button class="primary" type="button" data-go="home">Done</button>
+</main>
+
+<main id="game" class="screen game" hidden>
+  <section class="side rival" aria-label="Opponent">
+    <span class="medal"></span>
+    <h2 class="name"></h2>
+    <span class="clock" role="timer"></span>
+    <button id="pause" type="button" aria-label="Pause">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12M15 6v12"/></svg>
+    </button>
+  </section>
+
+  <section class="board" aria-label="Board"></section>
+
+  <section class="side mover" aria-label="Player to move">
+    <span class="medal"></span>
+    <div>
+      <h2 class="name"></h2>
+      <p class="task" aria-live="polite"></p>
+    </div>
+    <span class="clock" role="timer"></span>
+  </section>
+
+  <button class="cover" type="button" data-cover="ready" hidden>
+    <span class="starter-medal"></span>
+    <strong class="starter"></strong>
+    <span class="hint">Tap to start</span>
+  </button>
+
+  <section class="cover" data-cover="paused" hidden>
+    <h2>Paused</h2>
+    <button id="resume" class="primary" type="button">Resume</button>
+    <nav>
+      <button type="button" data-go="rules">Rules</button>
+      <button type="button" class="sound"></button>
+      <button id="resign" type="button">Resign</button>
+    </nav>
+  </section>
+
+  <section class="cover" data-cover="resign" hidden>
+    <h2 class="resign-question"></h2>
+    <button id="keep-playing" class="primary" type="button">Keep playing</button>
+    <nav><button id="confirm-resign" type="button">Resign</button></nav>
+  </section>
+</main>
+
+<main id="result" class="screen page" hidden>
+  <div class="preview"></div>
+  <div>
+    <h2 class="winner"></h2>
+    <p class="reason"></p>
+  </div>
+  <div class="score"></div>
+  <p class="last-word"><i class="orb awake"></i><span></span></p>
+  <button id="rematch" class="primary" type="button">Rematch</button>
+  <nav><button type="button" data-go="home">Home</button></nav>
+</main>
+
+<main id="rules" class="screen rules" hidden>
+  <section class="rule">
+    <div class="board demo" aria-hidden="true"></div>
+    <div><h2>Jump</h2><p>Move the ball exactly the number under it, in any direction.</p></div>
+  </section>
+  <section class="rule">
+    <div class="board demo" aria-hidden="true"></div>
+    <div><h2>Change</h2><p>The square it leaves goes from 1 to 2, 2 to 3, and 3 back to 1.</p></div>
+  </section>
+  <section class="rule">
+    <div class="board demo" aria-hidden="true"></div>
+    <div><h2>Win</h2><p>Send it past your opponent’s edge. Too far still counts.</p></div>
+  </section>
+  <p class="tip">You aren’t only moving the ball. You’re choosing your opponent’s next jump.</p>
+  <section class="practice">
+    <h2>Try it</h2>
+    <p class="practice-task" aria-live="polite"></p>
+    <div class="board mini" aria-label="Practice board"></div>
+    <button id="practice-again" type="button">New board</button>
+  </section>
+  <button id="leave-rules" class="primary" type="button">Done</button>
+</main>
+
+</body>
+</html>

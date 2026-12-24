@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="TRABO">
+  <rect width="240" height="240" fill="#101113"/>
+  <g fill="none" stroke="#C9B083" stroke-width="10" stroke-linecap="round">
+    <path d="M134.12 47.36A74 74 0 0 1 184.09 83.00"/>
+    <path d="M193.28 109.70A74 74 0 0 1 120.00 194.00"/>
+    <path d="M92.28 188.61A74 74 0 0 1 105.88 47.36"/>
+  </g>
+  <circle cx="120" cy="120" r="27" fill="#F2ECE0"/>
+</svg>
