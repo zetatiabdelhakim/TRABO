@@ -82,14 +82,14 @@ h2 { font: 400 26px/1.2 var(--display); }
 .player .name { display: block; }
 
 .options { --row: clamp(50px, 9dvh, 60px); border-bottom: 1px solid var(--line); }
-fieldset { display: flex; align-items: center; min-width: 0; height: var(--row); padding: 0; border: 0; border-top: 1px solid var(--line); }
-legend { float: left; flex: 1; padding: 0; text-align: left; color: var(--grey); }
-fieldset small { display: block; font-size: 13px; line-height: 1.2; color: var(--grey); }
-fieldset label { position: relative; cursor: pointer; }
-fieldset input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
-fieldset span { display: grid; place-content: center; height: calc(var(--row) - 1px); padding: 0 10px; color: var(--grey); border-bottom: 2px solid transparent; }
-fieldset input:checked + span { color: var(--ivory); border-color: var(--ivory); }
-fieldset input:focus-visible + span { outline: 2px solid var(--ivory); outline-offset: -4px; }
+.choice { display: flex; align-items: center; height: var(--row); border-top: 1px solid var(--line); }
+.choice .label { flex: 1; text-align: left; color: var(--grey); }
+.choice small { display: block; font-size: 13px; line-height: 1.2; color: var(--grey); }
+.choice label { position: relative; cursor: pointer; }
+.choice input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.choice label span { display: grid; place-content: center; height: calc(var(--row) - 1px); padding: 0 10px; color: var(--grey); border-bottom: 2px solid transparent; }
+.choice input:checked + span { color: var(--ivory); border-color: var(--ivory); }
+.choice input:focus-visible + span { outline: 2px solid var(--ivory); outline-offset: -4px; }
 
 .primary { height: clamp(50px, 8.4dvh, 56px); border-radius: 28px; background: var(--ivory); color: var(--black); font: 400 22px/1 var(--display); }
 .primary:active { background: #d9d2c4; }

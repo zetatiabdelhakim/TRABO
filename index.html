@@ -88,17 +88,17 @@
   </div>
 
   <form class="options">
-    <fieldset>
-      <legend>Board</legend>
+    <div class="choice" role="radiogroup" aria-label="Board">
+      <span class="label">Board</span>
       <label><input type="radio" name="size" value="quick"><span>Quick<small>9 × 7</small></span></label>
       <label><input type="radio" name="size" value="master"><span>Master<small>11 × 9</small></span></label>
-    </fieldset>
-    <fieldset>
-      <legend>Time<small>min + sec</small></legend>
+    </div>
+    <div class="choice" role="radiogroup" aria-label="Time, minutes plus seconds per move">
+      <span class="label">Time<small>min + sec</small></span>
       <label><input type="radio" name="time" value="3+2"><span>3 + 2</span></label>
       <label><input type="radio" name="time" value="5+3"><span>5 + 3</span></label>
       <label><input type="radio" name="time" value="10+0"><span>10 + 0</span></label>
-    </fieldset>
+    </div>
   </form>
 
   <button id="play" class="primary" type="button">Play</button>
